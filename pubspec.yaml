@@ -1,8 +1,9 @@
 name: typographic_markdown
+version: '0.1.0'
 description: >
   A set of inline syntax extensions to the markdown package for writing
   non-ASCII typographic content using ASCII.
-version: '0.1.0'
+repository: 'https://github.com/munificent/typographic_markdown'
 environment:
   sdk: '^3.13.0'
 dependencies:
